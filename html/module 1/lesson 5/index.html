@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor's appoinment</title>
+</head>
+
+<body>
+    <h1>
+        Doctor's appoinment
+    </h1>
+    <p>fill the form to book your appoinment</p>
+    <form>
+        <fieldset>
+            <legend>personal details </legend>
+            <label>
+                your name
+            </label>
+            <input type="text" placeholder="enter your full name">
+            <label>
+                patient id
+            </label>
+            <input type="password">
+            <label>
+                date of birth
+            </label>
+            <input type="date">
+        </fieldset>
+        <fieldset>
+            <legend>your visit</legend>
+            <label>choose your doctor
+            </label>
+            <select>
+                <option>Select a doctor</option>
+                <option value="suchak">dr suchak </option>
+                <option value="diya">dr diya </option>
+                <option value="aarav"> dr aarav </option>
+            </select>
+            <label>reason of visit</label>
+            <input type="radio">fever <input type="radio">cold <input type="radio">cough<input type="radio">dengue
+            <label>notes for doctor </label>
+            <textarea placeholder="notes for doctor"></textarea>
+            <label>prefered visiting days </label>
+            <input type="checkbox">monday<input type="checkbox">tuesday<input type="checkbox">sunday
+        </fieldset>
+        <input type="submit" value="submit">
+    </form>
+</body>
+
+</html>
+<!-- forms it is a special section on the web page tjay collects information from the user it is created using the form tag.
+     input  element created using the input tag it is a self closing tag it has type attribute with different values telling the browser what to take it is the most used tag.
+     attributed are text, password, date, radio, checkbox, submit.
+     label element it is created using label tag it adds a visible name or description next to the field.
+     button element it is created using button tag it creates a clickable button on the page.
+     fieldset created using fieldset tag, it groups related elements or related form fields inside a visible box on the page ,
+     legend is created using legend tag it writes the heading at the top of the field set box.
+     the select element is creates using the select tag this createas a drop down 
+     it needs an option tag for each choice the user can pick from.
+     the text area element creates a textarea tag, this is used for creating a large resizeable text box on the form where a user can type multiple lines. -->
